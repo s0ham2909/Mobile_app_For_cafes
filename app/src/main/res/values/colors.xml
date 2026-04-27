@@ -1,0 +1,16 @@
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="cafe_bg">#F9FAFB</color>
+    <color name="coffee_brown">#4B2E2B</color>    <!-- primary -->
+    <color name="caramel">#D88C5A</color>         <!-- accent -->
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="success_green">#2E7D32</color>
+    <color name="action_blue">#2563EB</color>
+
+    <color name="blue_600">#2563EB</color>
+    <color name="gray_500">#6B7280</color>
+    <color name="gray_900">#111827</color>
+    <color name="red_600">#DC2626</color>
+</resources>

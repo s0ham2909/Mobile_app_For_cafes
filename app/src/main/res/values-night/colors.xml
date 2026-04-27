@@ -1,0 +1,9 @@
+<resources>
+    <color name="cafe_bg">#1C1413</color>
+    <color name="coffee_brown">#E7D6CC</color>
+    <color name="caramel">#D88C5A</color>
+    <color name="card_bg">#2A1F1D</color>
+    <color name="text_primary">#F3ECE8</color>
+    <color name="text_muted">#C8B7AE</color>
+    <color name="success_green">#66BB6A</color>
+</resources>

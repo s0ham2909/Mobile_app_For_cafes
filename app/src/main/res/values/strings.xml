@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">COZY cafe</string>
+    <string name="title_orders">Orders</string>
+    <string name="title_cart">Cart</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_admin">Admin</string>
+</resources>

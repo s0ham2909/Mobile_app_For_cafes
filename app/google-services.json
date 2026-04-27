@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "992882602758",
+    "project_id": "miniproject-c4ac9f39",
+    "storage_bucket": "miniproject-c4ac9f39.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992882602758:android:d0474394e2d7095247a487",
+        "android_client_info": {
+          "package_name": "com.example.cafeorderingapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "992882602758-19njrinqnpgjhiah6jfslicm5nq2m44o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cafeorderingapp",
+            "certificate_hash": "605a20309fd63be46483e38a997ac021afd216ef"
+          }
+        },
+        {
+          "client_id": "992882602758-1bckv1qmvqlegkt1b76e5sbkhso08otb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2EIGqdcu_CHlwDAJwFDRioXPEOJbgRRk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "992882602758-1bckv1qmvqlegkt1b76e5sbkhso08otb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

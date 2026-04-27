@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/cafe_bg"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✅"
+        android:textSize="80sp"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Order Placed!"
+        android:textSize="28sp"
+        android:textColor="@color/success_green"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/txtOrderId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Order #123"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/txtOrderType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Type: dine-in"
+        android:textSize="16sp"
+        android:textColor="@color/text_muted"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/txtOrderTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total: ₹ 0"
+        android:textSize="16sp"
+        android:textColor="@color/text_muted"
+        android:layout_marginBottom="40dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnGoHome"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Go to Home"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_button_primary"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        android:layout_marginBottom="12dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnViewHistory"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="View History"
+        android:textColor="@color/coffee_brown"
+        android:backgroundTint="@android:color/transparent"
+        app:strokeColor="@color/coffee_brown"
+        app:strokeWidth="2dp"
+        android:textSize="16sp"
+        android:textAllCaps="false"/>
+
+</LinearLayout>

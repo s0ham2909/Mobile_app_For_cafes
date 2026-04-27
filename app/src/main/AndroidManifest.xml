@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.cafeorderingapp"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Café App"
+        android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+
+        <activity android:name=".activities.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activities.LoginActivity"/>
+        <activity android:name=".activities.MainActivity"/>
+        <activity android:name=".activities.CartActivity"/>
+        <activity android:name=".activities.BillingActivity"/>
+        <activity android:name=".activities.ConfirmationActivity"/>
+        <activity android:name=".activities.HistoryActivity"/>
+        <activity android:name=".activities.AdminPinActivity"/>
+        <activity android:name=".activities.AdminActivity"/>
+        <activity android:name=".activities.SettingsActivity"/>
+        <activity
+            android:name=".activities.RecommendationsActivity"
+            android:exported="false"/>
+
+        <!-- CRUD Admin Activities -->
+        <activity
+            android:name=".activities.AdminMenuActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".activities.AddEditMenuItemActivity"
+            android:exported="false"/>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"/>
+        </provider>
+
+    </application>
+
+</manifest>
